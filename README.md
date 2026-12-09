@@ -1,5 +1,7 @@
 # 便签 · dsh-go-notes
 
+> 需要 App 本体？→ **[DSH Go 仓库](https://github.com/ccch1mneyyy/dsh-Go)**（dsh-go — DeepSeek Harness 装进口袋）
+
 给 [DSH Go](https://github.com/ccch1mneyyy/dsh-Go) 手机 App 的原生小插件：把输入框里写好的一段话一键存成便签，随时翻出来、复制、导出、导入。
 
 聊天记录会长，便签不会。适合存「待会儿要问的事」「这段提示词先留着」「临时抄的报错」。
