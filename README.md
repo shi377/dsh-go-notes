@@ -18,7 +18,9 @@
 
 先确认手机上的 DSH Go 已经装好、引擎初始化完成（终端里 `dsh` 能跑）。
 
-**从 npm：**
+**从 npm：**（尚未发布 —— 命令先放在这儿，发到 npm 之后删掉这段说明）
+
+> ⚠️ 这个包还没发到 npm，下面这条命令现在会失败。请先用下面的 Release 或本地目录安装。
 
 ```sh
 dsh plugin --profile web add dsh-go-notes
@@ -76,7 +78,7 @@ dsh plugin --profile web remove dsh-go-notes
 
 ## 开发
 
-它是一个普通的 npm 包：`package.json` 里的 `dshGo` 声明 App 里出现什么，`lib/index.js` 在引擎里处理点按、推数据。App 只画声明和 JSON 视图，不执行插件代码。
+它是一个普通的 npm 包：`package.json` 里的 `dshGo` 声明 App 里出现什么，`index.js` 在引擎里处理点按、推数据。App 只画声明和 JSON 视图，不执行插件代码。
 
 ```sh
 node ~/.dsh/skills/dsh-go-plugin/kit/bin/check.mjs . --load
@@ -96,7 +98,7 @@ Native plugin for the DSH Go mobile app: save the composer text as a note with o
 - **Import**: reads the clipboard, splitting on `---` (one note per line otherwise).
 - **Clear**: two taps, so a stray tap cannot wipe anything.
 
-Install: `dsh plugin --profile web add dsh-go-notes`, then restart the engine from the app's Engine page.
+Install from the release tarball — `dsh plugin --profile web add https://github.com/shi377/dsh-go-notes/releases/download/v1.0.0/dsh-go-notes-1.0.0.tgz` — then restart the engine from the app's Engine page. Not on npm yet.
 
 Data lives in `data/notes.json` inside the plugin directory and never leaves the device.
 
