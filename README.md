@@ -4,6 +4,8 @@
 
 聊天记录会长，便签不会。适合存「待会儿要问的事」「这段提示词先留着」「临时抄的报错」。
 
+> 用**网页版**或 **DSH Desktop**？那是另一个插件：[dsh-rightbar-notes](https://github.com/shi377/dsh-rightbar-notes)，在右侧栏提供同样的便签，导出/导入格式相通。
+
 ## 功能
 
 - **存便签**：输入框上方的胶囊，把当前输入框文字存成一条便签（不会发送，不会清空输入框）
@@ -91,6 +93,8 @@ node ~/.dsh/skills/dsh-go-plugin/kit/bin/check.mjs . --load
 ## English
 
 Native plugin for the DSH Go mobile app: save the composer text as a note with one tap, then browse, copy, export and import notes.
+
+> On the **web GUI** or **DSH Desktop**? Use [dsh-rightbar-notes](https://github.com/shi377/dsh-rightbar-notes) instead — a right-sidebar panel with the same export/import format.
 
 - **Save**: the capsule above the composer stores the current composer text as a note (never sends it).
 - **Notes**: every conversation's notes in one list, newest first; tap one to copy.
