@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-notes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Notes for DSH Go: save the composer text with one tap, browse every conversation's notes, export and import.",
   "type": "module",
   "main": "index.js",
@@ -28,26 +28,60 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "便签", "en": "Notes" },
+    "title": {
+      "zh": "便签",
+      "en": "Notes"
+    },
     "icon": "note",
-    "wants": ["draft", "clipboard"],
+    "wants": [
+      "draft",
+      "clipboard"
+    ],
     "contributes": {
       "composer.actions": [
-        { "id": "save-draft", "label": "存便签", "icon": "note" },
-        { "id": "open-notes", "label": "便签本", "icon": "note", "effect": { "type": "open", "page": "panel:notes" } }
+        {
+          "id": "save-draft",
+          "label": "存便签",
+          "icon": "note"
+        },
+        {
+          "id": "open-notes",
+          "label": "便签本",
+          "icon": "note",
+          "effect": {
+            "type": "open",
+            "page": "panel:notes"
+          }
+        }
       ],
       "composer.tools": [
-        { "id": "import-notes", "label": "导入便签", "icon": "download" }
+        {
+          "id": "import-notes",
+          "label": "导入便签",
+          "icon": "download"
+        }
       ],
       "session.actions": [
-        { "id": "info-notes", "label": "便签本", "icon": "note", "effect": { "type": "open", "page": "panel:notes" } }
+        {
+          "id": "info-notes",
+          "label": "便签本",
+          "icon": "note",
+          "effect": {
+            "type": "open",
+            "page": "panel:notes"
+          }
+        }
       ],
       "panels": [
         {
           "id": "notes",
           "title": "便签",
           "icon": "note",
-          "placement": ["chat.panel", "session.tab", "features"]
+          "placement": [
+            "chat.panel",
+            "session.tab",
+            "features"
+          ]
         }
       ]
     }

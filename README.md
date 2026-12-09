@@ -22,9 +22,7 @@
 
 先确认手机上的 DSH Go 已经装好、引擎初始化完成（终端里 `dsh` 能跑）。
 
-**从 npm：**（尚未发布 —— 命令先放在这儿，发到 npm 之后删掉这段说明）
-
-> ⚠️ 这个包还没发到 npm，下面这条命令现在会失败。请先用下面的 Release 或本地目录安装。
+**从 npm：**
 
 ```sh
 dsh plugin --profile web add dsh-go-notes
@@ -104,7 +102,7 @@ Native plugin for the DSH Go mobile app: save the composer text as a note with o
 - **Import**: reads the clipboard, splitting on `---` (one note per line otherwise).
 - **Clear**: two taps, so a stray tap cannot wipe anything.
 
-Install from the release tarball — `dsh plugin --profile web add https://github.com/shi377/dsh-go-notes/releases/download/v1.0.0/dsh-go-notes-1.0.0.tgz` — then restart the engine from the app's Engine page. Not on npm yet.
+Install: `dsh plugin --profile web add dsh-go-notes`, or from the release tarball, then restart the engine from the app's Engine page.
 
 Data lives in `data/notes.json` inside the plugin directory and never leaves the device.
 
