@@ -1,0 +1,55 @@
+{
+  "name": "dsh-go-notes",
+  "version": "1.0.0",
+  "description": "Notes for DSH Go: save the composer text with one tap, browse every conversation's notes, export and import.",
+  "type": "module",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-go",
+    "dsh-plugin",
+    "deepseek-harness",
+    "notes"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "便签", "en": "Notes" },
+    "icon": "note",
+    "wants": ["draft", "clipboard"],
+    "contributes": {
+      "composer.actions": [
+        { "id": "save-draft", "label": "存便签", "icon": "note" },
+        { "id": "open-notes", "label": "便签本", "icon": "note", "effect": { "type": "open", "page": "panel:notes" } }
+      ],
+      "composer.tools": [
+        { "id": "import-notes", "label": "导入便签", "icon": "download" }
+      ],
+      "session.actions": [
+        { "id": "info-notes", "label": "便签本", "icon": "note", "effect": { "type": "open", "page": "panel:notes" } }
+      ],
+      "panels": [
+        {
+          "id": "notes",
+          "title": "便签",
+          "icon": "note",
+          "placement": ["chat.panel", "session.tab", "features"]
+        }
+      ]
+    }
+  }
+}
